@@ -6,18 +6,17 @@
     <title>個人網站範例</title>
     <meta name="description" content="簡單的個人網站範例">
     <link rel="stylesheet" href="styles.css">
-    <!-- <style>
-        /* 小型內嵌樣式：讓 <a> 看起來像按鈕（可選） */
-        .btn{display:inline-block;padding:8px 14px;background:#0b76ff;color:#fff;text-decoration:none;border-radius:6px}
-        .btn.secondary{background:#6b7280}
-    </style> -->
+    
 </head>
-<body>
+<body>  
     <h1>Hi 我是練習兩年半的練習生</h1>
     <p>喜歡唱跳 rap 籃球</p>
     <img width="100" height="100" src="chicken.png" alt="小黑子">
     <br>
-    <button>like</button> <input type="button" value="dislike"/>
+    <div class="inline-actions center-flex">
+        <button type="button" class="btn-like">like</button>
+        <input type="button" class="btn-dislike" value="dislike"/>
+    </div>
     <a href="intro.html">進入網站</a>
 </body>
 </html>

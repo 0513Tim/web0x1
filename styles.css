@@ -1,0 +1,60 @@
+body { background: #f5f5f5; }
+h1 { color: #4b6bfb; }
+img { border-radius: 50%; box-shadow: 0 0 10px #aaa; }
+p { background: #fff; padding: 10px; border-radius: 8px; }
+a { color: #4b6bfb; text-decoration: none; }
+a:hover { color: #ff9800; }
+
+/* 新增 body 樣式以使用 flex 置中 */
+body{
+	color:#111;
+	padding:20px;
+	display:flex;
+	flex-direction:column;
+	justify-content:center; /* 垂直置中 */
+	align-items:center;     /* 水平置中 */
+	min-height:100vh;      /* 讓 body 撐滿視窗高度以便垂直置中 */
+}
+
+/* 通用的 flex 置中工具類：將元素內容水平與垂直置中 */
+.center-flex{
+	display:flex;
+	justify-content:center;
+	align-items:center;
+}
+
+/* 針對 intro 頁面主區塊：垂直置中並限制最大寬度 */
+.intro-page{
+	display:flex;
+	flex-direction:column;
+	justify-content:center; /* 垂直置中 */
+	align-items:center;     /* 水平置中 */
+	min-height:calc(100vh - 120px); /* 扣掉 header/footer 的高度預估，視情況微調 */
+	width:100%;
+	max-width:720px;
+}
+
+/* 讓 like / dislike 同一排顯示 */
+.inline-actions{
+	display:flex;
+	flex-direction:row;
+	gap:8px; /* 按鈕間距 */
+	justify-content:center;
+	align-items:center;
+	margin:8px 0; /* 與上下元素留白 */
+}
+
+/* 簡單按鈕樣式，應用於 like/dislike */
+.inline-actions button,
+.inline-actions input[type="button"]{
+	display:inline-block; /* 同一排 */
+	padding:6px 12px; /* padding */
+	border:2px solid rgba(0,0,0,0.12); /* border */
+	background-color:#fff; /* background-color */
+	color:#111; /* color */
+	border-radius:6px;
+	cursor:pointer;
+}
+
+.inline-actions .btn-like{background-color:#f8fafc}
+.inline-actions .btn-dislike{background-color:#f3f4f6}
